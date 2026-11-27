@@ -1,8 +1,20 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# rive-mcp-playground
 
-## Getting Started
+A Next.js landing page that shows its motion system running, not described.
 
-First, run the development server:
+**Reviewed 2026-11-27** · 2026-08-26 → 2026-08-26 · 4 commits
+
+- **What it is** — A Next.js 16 and React 19 landing page with a live Rive hero, an OKLCH token system and a waitlist route.
+- **Focus** — Proving a Rive-driven design system on the page itself.
+- **Learning outcome** — See an interactive animation in the hero and submit an address to the waitlist API.
+- **Innovation** — The hero embeds the Rive runtime rather than a still frame, so the page demonstrates the exact capability it advertises.
+- **Build** — one-day build, 4 commits
+
+## Screenshots / evidence
+
+No captured visual surface — no screenshots or screen recordings are committed to this repo.
+
+## Run
 
 ```bash
 npm run dev
@@ -14,23 +26,7 @@ pnpm dev
 bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Details
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Tokens follow an OKLCH system recorded in DESIGN.md; the scaffold uses Tailwind v4 and `next/font` with Geist.
+- Editing `app/page.tsx` hot-reloads the page at http://localhost:3000.
